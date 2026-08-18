@@ -1,0 +1,119 @@
+/* 1. VARIÁVEIS DE CORES (O JavaScript altera esses valores) */
+:root {
+    --bg-color: #ffffff;
+    --text-color: #333333;
+    --card-color: #f4f4f9;
+}
+
+/* 2. CONFIGURAÇÕES GERAIS DA PÁGINA */
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    background-color: rgba(0, 0, 0, 0.03); /* Dá um fundo bem sutil para destacar os elementos */
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+h1, h2 {
+    text-align: center;
+    color: var(--text-color); /* Garante que os títulos também mudam de cor */
+}
+
+/* 3. PAINEL DE PERSONALIZAÇÃO DE CORES */
+.customizer {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 25px;
+    padding: 15px;
+    border: 2px dashed var(--text-color); /* A borda pontilhada acompanha a cor do texto */
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.4);
+}
+
+.customizer label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    color: var(--text-color);
+}
+
+.customizer input[type="color"] {
+    cursor: pointer;
+    border: none;
+    background: transparent;
+    width: 40px;
+    height: 30px;
+}
+
+/* 4. FORMULÁRIO DE ATIVIDADES */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+input, textarea {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    font-family: inherit;
+    background-color: #ffffff;
+    color: #333333; /* Mantém as letras digitadas legíveis nos inputs */
+}
+
+textarea {
+    resize: vertical;
+    height: 80px;
+}
+
+button {
+    background-color: #25d366; /* Verde característico do WhatsApp */
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 6px;
+    padding: 12px;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background-color: #1ebd57;
+}
+
+/* 5. ESTILO DOS CARDS DAS ATIVIDADES SALVAS */
+.card {
+    background-color: var(--card-color); /* Altera com o seletor de Card */
+    color: var(--text-color); /* O texto dentro do card acompanha o seletor de Texto */
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+    border-left: 5px solid #25d366;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.04);
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.card h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.card p {
+    margin: 5px 0;
+}

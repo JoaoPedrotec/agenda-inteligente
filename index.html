@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Agenda Personalizável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>📅 Agenda Inteligente</h1>
+        
+        <!-- Painel de Personalização (As IDs combinam exatamente com o JS) -->
+        <fieldset class="customizer">
+            <legend>🎨 Personalizar Tema</legend>
+            <label>Cor de Fundo: <input type="color" id="bgColor" value="#ffffff"></label>
+            <label>Cor do Texto: <input type="color" id="textColor" value="#333333"></label>
+            <label>Cor do Card: <input type="color" id="cardColor" value="#f4f4f9"></label>
+        </fieldset>
+
+        <!-- Formulário da Atividade -->
+        <form id="activityForm">
+            <input type="text" id="name" placeholder="Nome da Atividade" required>
+            <input type="date" id="date" required>
+            <input type="time" id="time" required>
+            <textarea id="extra" placeholder="Informação Extra (Ex: Local, observação)"></textarea>
+            <input type="tel" id="phone" placeholder="WhatsApp (Ex: 5511999999999)" required>
+            <button type="submit">Salvar Atividade</button>
+        </form>
+
+        <!-- Lista de Atividades -->
+        <h2>Atividades Agendadas</h2>
+        <div id="activityList"></div>
+    </div>
+
+    <!-- O script fica no final do body para garantir que o HTML carregue antes dele rodar -->
+    <script src="script.js"></script>
+</body>
+</html>
